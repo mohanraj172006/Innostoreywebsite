@@ -82,18 +82,6 @@ export default function LeadershipPage() {
           <div className="max-w-6xl mx-auto flex flex-wrap justify-center gap-8">
             <div className="w-full md:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)]">
               <TeamCard
-                name="Ms. S. Kaleeswari"
-                role="Academic Programs Lead"
-                image="/images/kaleeswari_director_v2.jpg"
-                bio="Leading InnoStorey's academic initiatives, student incubation programs, hands-on engineering workshops, and prototype development across emerging domains."
-                isFounder={true}
-                badge="Academic Lead"
-                linkedin="https://www.linkedin.com/in/innostorey-innovations-127b83332"
-                email="innostoreyinnovations@gmail.com"
-              />
-            </div>
-            <div className="w-full md:w-[calc(50%-1rem)] lg:w-[calc((100%-4rem)/3)]">
-              <TeamCard
                 name="Ms. C. Sharanya"
                 role="Technical Operational Lead"
                 image="/images/sharanya_technical_lead_v3.jpg"
